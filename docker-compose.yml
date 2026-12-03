@@ -1,0 +1,28 @@
+services:
+        web:
+            image: nginx:alpine
+            container: my_container_web
+
+            ports:
+            - "8080:8080"
+
+            depends_on:
+            - db
+
+            restart:
+                always
+
+        db:
+            image: mysql:3.0
+            container: my_container_db
+
+            environment:
+                MYSQL_ROOT_PASSWORD: rootpassword
+
+            restart:
+                always
+            
+            volumes:
+            - mysql-data
+
+        
