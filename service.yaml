@@ -10,3 +10,12 @@ spec:
     - port: 80
       targetPort: 8080
       nodePort: 30080
+
+# kubectl get nodes
+# kubectl get pods
+# kubectl get deployments
+# kubectl get services
+# kubectl apply -f deployment.yml
+# kubectl delete -f deployment.yml
+# kubectl describe pod POD_NAME
+# kubectl logs POD_NAME

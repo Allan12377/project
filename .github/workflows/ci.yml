@@ -22,3 +22,21 @@ jobs:
 
       - name: Run tests
         run: python -m pytest
+
+#         git init
+# git status
+# git add .
+# git commit -m "First commit"
+# git push
+# git pull
+# git clone REPOSITORY_URL
+
+# git config --global user.name "Your Name"
+
+# git config --global user.email "your@email.com"
+# git branch payment
+# git switch payment
+# git switch -c payment
+# git switch main
+
+# git merge payment

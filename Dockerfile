@@ -12,6 +12,16 @@ EXPOSE 8080
 
 CMD ["python", "app.py"]
 
+# docker images
+# docker ps
+# docker ps -a
+# docker build -t myapp:1.0 .
+# docker run -d -p 8080:8080 myapp:1.0
+# docker stop CONTAINER_NAME
+# docker rm CONTAINER_NAME
+# docker rmi IMAGE_NAME
+# docker logs CONTAINER_NAME
+
 # docker-compose.yml
 # version: "3.8"
 # services:
@@ -87,3 +97,11 @@ CMD ["python", "app.py"]
 
 # docker rm -f results-container
 
+# kubectl get nodes
+# kubectl get pods
+# kubectl get deployments
+# kubectl get services
+# kubectl apply -f deployment.yml
+# kubectl delete -f deployment.yml
+# kubectl describe pod POD_NAME
+# kubectl logs POD_NAME
