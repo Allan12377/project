@@ -1,28 +1,23 @@
 services:
-        web:
-            image: nginx:alpine
-            container: my_container_web
+  web:
+    build: .
+    image: kabale-web:1.0
+    container_name: kabale_web
+    ports:
+      - "80:8080"
+    depends_on:
+      - db
+    restart: always
 
-            ports:
-            - "8080:8080"
+  db:
+    image: mysql:8.4
+    container_name: kabale_mysql
+    environment:
+      # Use a real secret instead of this development-only default in production.
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-devpassword}
+    restart: always
+    volumes:
+      - db_data:/var/lib/mysql
 
-            depends_on:
-            - db
-
-            restart:
-                always
-
-        db:
-            image: mysql:3.0
-            container: my_container_db
-
-            environment:
-                MYSQL_ROOT_PASSWORD: rootpassword
-
-            restart:
-                always
-            
-            volumes:
-            - mysql-data
-
-        
+volumes:
+  db_data:
